@@ -120,3 +120,48 @@ zetaglobal.net, 525, RESELLER
 kidoz.net, 14260, RESELLER, a109366414b7335e
 kidoz.net, 15467, RESELLER, a109366414b7335e
 lijit.com, 528770, RESELLER, fafdf38b16bf6b2b
+thunder-monetize.com, 2158729563, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
+verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
+e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
+lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
+pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
+triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+xandr.com, 7353, RESELLER
+smartclip.net, 15458, RESELLER
+pubmatic.com, 160145, RESELLER, 5d62403b186f2ace
+pubmatic.com, 168244, RESELLER, 5d62403b186f2ace
+sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
+triplelift.com, 12908, RESELLER, 6c33edb13117fd86
+rubiconproject.com, 20744, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 24752, RESELLER, 0bfd66d529a55807
+video.unrulymedia.com, 947824792, RESELLER
+pubmatic.com, 158154, RESELLER, 5d62403b186f2ace
+loopme.com, 2896, RESELLER, 6c8d5f95897a5a3b
+freewheel.tv, 741650, RESELLER
+bold-win.com, 1189, RESELLER, 71746737d0bab951
+bigo.sg, adidz3dyfp, RESELLER
+toponad.com, 165535463cfb70, RESELLER, 1d49fe424a1a456d
+smartadserver.com, 4625, RESELLER, 060d053dcf45cbf3
+media.net, 8CU5L226O, RESELLER
+rubiconproject.com, 17328, RESELLER, 0bfd66d529a55807
+loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
+smaato.com, 1100055750, RESELLER, 07bcf65f187117b4
+rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
+pubnative.net, 1009458, RESELLER, d641df8625486a7b
+pubmatic.com, 159906, RESELLER, 5d62403b186f2ace
+sharethrough.com, 5294, RESELLER, d53b998a7bd4ecd2
+openx.com, 561446248, RESELLER, 6a698e2ec38604c6
+media.net, 8CAXEGFDP, RESELLER
+triplelift.com, 12158, RESELLER, 6c33edb13117fd86
+openx.com, 540393169, RESELLER, 6a698e2ec38604c6
+adwmg.com, 159512, RESELLER, c9688a22012618e7
+bold-win.com, 1013, RESELLER, 71746737d0bab951
+media.net, 8CU9B72O6, RESELLER
+thebrave.io, 1234634, RESELLER, c25b2154543746ac
+smartadserver.com, 5294, RESELLER, 060d053dcf45cbf3
+xandr.com, 13799, RESELLER
+sharethrough.com, UvcAx8IL, RESELLER, d53b998a7bd4ecd2
+rubiconproject.com, 25978, RESELLER, 0bfd66d529a55807
