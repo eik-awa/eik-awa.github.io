@@ -2,7 +2,6 @@ loopme.com, 20775, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 11463, RESELLER, 6c8d5f95897a5a3b
 media.net, 8cuh46n56, RESELLER
 media.net, 8cuuq286l, RESELLER
-media.net, 8cusc3uj7, RESELLER
 media.net, 8cu675n41, RESELLER
 programmaticx.ai, 84448, RESELLER, b42d42eb28400efa
 pubmatic.com, 159501, RESELLER, 5d62403b186f2ace
